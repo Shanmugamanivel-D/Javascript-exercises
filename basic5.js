@@ -268,3 +268,76 @@ for (let z = 1; z <= 50; z++)
         console.log(`${num5} * ${i} = ${num5 * i}`);
     }
 }
+
+// Write a function named countCharacters() that:
+// 1. Accepts one parameter str.
+// 2. Uses a for loop.
+// 3. Counts how many times the letter "a" appears.
+// 4. Returns the count.
+// 5. Calls the function with "banana".
+
+
+
+
+function countCharacters(str) {
+    let count = 0;
+
+    for (let i = 0; i < str.length; i++) {
+        if (str[i] === "a") {
+            count++;
+        }
+    }
+
+    return count;
+}
+
+console.log(countCharacters("banana"));
+
+
+
+
+
+// Write a function named countConsonants() that:
+// 1. Accepts one parameter str.
+// 2. Uses a for loop.
+// 3. Counts all consonants in the given string.
+// 4. Returns the total count.
+// 5. Call it with "javascript".
+
+function countConsonants(str) {
+    let count = 0;
+
+    for (let i = 0; i < str.length; i++) {
+        if (str[i] != "a"
+            && str[i] != "e"
+            && str[i] != "i"
+            && str[i] != "o"
+            && str[i] != "u") {
+            count++;
+        }
+    }
+
+    return count;
+}
+
+console.log(countConsonants("Javascript"));
+
+// Write a function named countCharacter() that:
+// 1. Accepts two parameters: str and target.
+// 2. Uses a for loop.
+// 3. Counts how many times the target character appears.
+// 4. Returns the count.
+// 5. Call it with "programming" and "g".
+
+function countCharacter(str, target) {
+  let count = 0;
+  for (let i=0; i < str.length; i++)
+  {
+    if (str[i] === target){
+      count++;
+    }
+  }
+  return count;
+}
+
+console.log(countCharacter("programming", "g"));
