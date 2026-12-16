@@ -341,3 +341,24 @@ function countCharacter(str, target) {
 }
 
 console.log(countCharacter("programming", "g"));
+
+
+
+// Write a function named reverseString() that:
+// 1. Accepts one parameter str.
+// 2. Uses a for loop.
+// 3. Reverses the given string.
+// 4. Returns the reversed string.
+// 5. Calls the function with "javascript".
+
+function reverseString(str) {
+    let reversed = "";
+
+    for (i=str.length - 1; i>=0; i--)
+    {
+        reversed = reversed + str[i]
+    }
+    return reversed;
+}
+
+console.log(reverseString("javascript"));
