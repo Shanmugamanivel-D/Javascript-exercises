@@ -362,3 +362,32 @@ function reverseString(str) {
 }
 
 console.log(reverseString("javascript"));
+
+function reverseString(str){
+    let reverse = "";
+    for (let i = str.length -1; i >=0; i--)
+    {
+        reverse += str[i]
+    }
+    return reverse;
+}
+
+console.log(reverseString("Shanmugamanivel"));
+
+
+function isPalindrome(str) {
+    let reversed = "";
+
+    for (let u = str.length-1; u>=0; u--)
+    {
+        reversed += str[u];
+    }
+    if (str === reversed) {
+        return "Palindrome";
+    }
+    else {
+        return "Not a Palindrome";
+    }
+}
+
+console.log(isPalindrome("vikatakavi"));
